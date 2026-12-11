@@ -1,0 +1,19 @@
+.reporte-container{
+    width:400px;
+    margin:30px auto;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:10px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:5px;
+}

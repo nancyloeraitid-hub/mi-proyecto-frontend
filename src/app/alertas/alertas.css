@@ -1,0 +1,23 @@
+.alertas-container{
+    width:500px;
+    margin:40px auto;
+}
+
+.alerta{
+    padding:15px;
+    border-radius:10px;
+    color:white;
+    font-weight:bold;
+}
+
+.peligro{
+    background:red;
+}
+
+.precaucion{
+    background:orange;
+}
+
+.seguro{
+    background:green;
+}
